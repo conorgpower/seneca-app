@@ -12,7 +12,7 @@
 
 - RevenueCat integration for iOS and Android in-app purchases
 - Weekly, monthly, and yearly subscription tiers
-- 7-day free trial with trial-ending push notification reminders
+- 3-day free trial with trial-ending push notification reminders
 - Subscription status caching and entitlement checking
 - Paywall screen gating access to the main app
 
